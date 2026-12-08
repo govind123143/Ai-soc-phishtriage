@@ -11,5 +11,3 @@ A phishing triage assistant for SOC analysts. It takes a raw .eml file, runs det
 **Design principle:** Python verifies the security facts. The model explains them.
 
 **Licence:** MIT
-
-Then build the parser. Send me the commit when three sample emails parse without crashing.
